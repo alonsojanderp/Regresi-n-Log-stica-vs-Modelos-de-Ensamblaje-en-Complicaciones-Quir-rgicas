@@ -44,3 +44,6 @@ Los dos factores más predictivos (según importancias) fueron:
 ### 4) Conclusión ejecutiva (para Jefe de Cirugía)
 El Ensamblaje mejora el rendimiento porque capta interacciones clínicas relevantes (por ejemplo, que el efecto de edad/comorbilidades cambie según el tipo de cirugía).  
 Si el objetivo es **alerta temprana y priorización**, el aumento de AUC puede justificar perder el OR directo del modelo logístico, siempre que se acompañe de herramientas de interpretabilidad (árbol simple, importancias) y validación antes de uso clínico.
+git add comparacion_ensembles.py decision_tree_maxdepth3.png feature_importances_random_forest.png README.md
+git commit -m "Comparación logística vs ensamblajes + interpretabilidad"
+git push
