@@ -1,5 +1,4 @@
 [README_ENSEMBLES_ADDENDUM.md](https://github.com/user-attachments/files/24244723/README_ENSEMBLES_ADDENDUM.md)
-# Sección para pegar en tu README.md (Comparación Ensamblajes)
 
 ## Comparación Predictiva: Logística vs Ensamblaje (Complicaciones Quirúrgicas)
 
