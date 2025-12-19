@@ -15,7 +15,7 @@ no modela de forma nativa.
 
 ---
 
-## 1️⃣ Interpretabilidad No Lineal: Árbol de Decisión (max_depth = 3)
+## 1 Interpretabilidad No Lineal: Árbol de Decisión (max_depth = 3)
 
 La siguiente figura muestra el Árbol de Decisión entrenado con una profundidad máxima de 3,
 utilizado como herramienta de interpretabilidad.
@@ -37,7 +37,7 @@ Regresión Logística sin crear términos de interacción explícitos.
 
 ---
 
-## 2️⃣ Modelo Lineal de Línea Base: Regresión Logística
+## 2 Modelo Lineal de Línea Base: Regresión Logística
 
 Se entrenó una Regresión Logística como modelo base, representando el enfoque clásico
 utilizado en epidemiología clínica.
@@ -51,7 +51,7 @@ lo que limita su capacidad para modelar relaciones no lineales o dependientes de
 
 ---
 
-## 3️⃣ Modelo de Ensamblaje: Random Forest
+## 3 Modelo de Ensamblaje: Random Forest
 
 Se entrenó un modelo de Random Forest con 100 árboles, capaz de capturar relaciones
 no lineales e interacciones complejas de manera automática.
@@ -66,7 +66,7 @@ flexible del riesgo clínico.
 
 ---
 
-## 4️⃣ Importancia de Atributos (Random Forest)
+## 4 Importancia de Atributos (Random Forest)
 
 La siguiente figura muestra la importancia relativa de las variables según el modelo
 de ensamblaje.
@@ -84,7 +84,7 @@ post-operatorias en el modelo no lineal.
 
 ---
 
-## 5️⃣ Reflexión Crítica: Bias–Varianza
+## 5 Reflexión Crítica: Bias–Varianza
 
 La comparación entre ambos modelos ilustra el compromiso clásico Bias–Varianza:
 
@@ -95,7 +95,7 @@ La comparación entre ambos modelos ilustra el compromiso clásico Bias–Varian
 
 ---
 
-## 6️⃣ Conclusión Ejecutiva (Jefe de Cirugía)
+## 6 Conclusión Ejecutiva (Jefe de Cirugía)
 
 El uso de modelos de ensamblaje permite capturar patrones clínicos complejos y
 contextuales que no son modelados por enfoques lineales tradicionales.
